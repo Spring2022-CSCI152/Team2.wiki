@@ -1,9 +1,11 @@
 # Story Cards: 
 
-1. Login
+## 1. Login
+
 As a recurring user, I want to login using my twitter, gmail, or username and password so that I can access my account.
 
-2. Register
+## 2. Register
+
 As a new user, I want to be able to create an account by using my twitter, gmail, or creating a new username and password so that I can have an account with NFT. 
 
 3. Photos/Photo Gallery
