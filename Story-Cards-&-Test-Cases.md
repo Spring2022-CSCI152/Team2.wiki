@@ -8,7 +8,9 @@ As a new user, I want to be able to create an account by using my twitter, gmail
 
 3. Photos/Photo Gallery
   a. As a user, I want to upload and organize my photos so that other users may see my art with ease.
+
   b. As a programmer, I want to organize the photo gallery section so that the user and onlookers won’t have problems using/find it 
+
   c. As a user, I want to upload my photos so that my art may be protected from theft or figure out if existing art has been taken    already.
 
 4. Edit Profile
