@@ -24,5 +24,10 @@ As an artist, I want to detect other art/images that are similar to mine so that
 As an artist, I want to be alerted when my artwork has potentially been stolen so that I’m made aware of this.
 
 Test Cases: 
+
 <img width="678" alt="TestCases1" src="https://user-images.githubusercontent.com/80990614/153523610-0820965d-dbe3-4c39-ad53-f0e3cfd6d54f.png">
+
+<img width="598" alt="TestCases2" src="https://user-images.githubusercontent.com/80990614/153524238-d51ac591-7ff9-4c71-9561-1fdc64e25b9c.png">
+
+
 
