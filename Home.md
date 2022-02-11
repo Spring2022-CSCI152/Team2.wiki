@@ -12,5 +12,3 @@ Travis Quigg: Full Stack (mostly Frontend)
 
 Mitchell Maltezo: Backend
 
-* Add in story cards and test cases
-
