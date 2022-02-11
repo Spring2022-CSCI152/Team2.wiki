@@ -1,6 +1,7 @@
 Welcome to the Team2 wiki!
 
 **Roles:**
+
 John Eagan: AI/ML, Backend
 
 Mary Valencia: Frontend
