@@ -27,7 +27,8 @@ Test Cases:
 
 <img width="678" alt="TestCases1" src="https://user-images.githubusercontent.com/80990614/153523610-0820965d-dbe3-4c39-ad53-f0e3cfd6d54f.png">
 
-<img width="598" alt="TestCases2" src="https://user-images.githubusercontent.com/80990614/153524238-d51ac591-7ff9-4c71-9561-1fdc64e25b9c.png">
+<img width="677" alt="TestCases2" src="https://user-images.githubusercontent.com/80990614/153524391-d28e0ef4-b0a1-43fd-93eb-8a1a305fa9ec.png">
 
+<img width="676" alt="TestCases3" src="https://user-images.githubusercontent.com/80990614/153524401-60fab542-d900-41ab-bf91-88c4a0596d05.png">
 
 
