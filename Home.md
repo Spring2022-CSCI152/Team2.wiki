@@ -52,12 +52,12 @@ the client in our project is the website we created. The website will be able to
 
 The Server will connect the client and the database. It will take the users input for which kind of labor they are interested in and send it to the web server to search through all of the users' profiles. The server sees which ones match the keywords the user is looking for. It will also take the users' profile information and store it into a database.
 
-2.3 User characteristics
+### 2.3 User characteristics
 The users of Not for Thieves will consist of one type: Independent artists that are wanting to protect their private property aka artwork. The artist will have their artwork only prescribed to that said artist and will prevent any illegal minting. 
 
 Artists will be able to update their information and will be able to display their artwork for the general public.
 
-2.4 Constraints
+### 2.4 Constraints
 
 Design Constraints
 
@@ -70,7 +70,7 @@ Resource Constraints
 3. Inability to implement Twitter Login feature due to unauthorized access to Twitter. 
 
 
-3. Project Features/ Requirements
-3.1 UI Requirements
+## 3. Project Features/ Requirements
+### 3.1 UI Requirements
 
 UI Requirements
