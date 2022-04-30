@@ -1,14 +1,13 @@
-Welcome to the Team2 wiki!
+# Welcome to the Team2 wiki!
 
-**Roles:**
-
+## Group Members:
 John Eagan: AI/ML, Backend
 
 Mary Valencia: Frontend
 
 Anthony Marin: Frontend
 
-Travis Quigg: Full Stack (mostly Frontend)
+Travis Quigg: Full Stack 
 
 Mitchell Maltezo: Backend
 
@@ -24,19 +23,19 @@ Mitchell Maltezo: Backend
 
 
 
-1.Introduction
-1.1 Purpose
+## 1.Introduction
+### 1.1 Purpose
 Not For Thieves is a web based service made to cross check digital art with OpenSeas to check and see if it has been minted. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
 
-1.2 Scope
+### 1.2 Scope
 
 Digital Artists will now have an application to cross check their digital artwork to see if it has been minted and stolen for monetary gain outside of the artists' locust of control. They will be able to edit their profiles and see all of their digital artwork in a gallery. They will also will be alerted for any artwork that have been stolen. 
 
-2. Project Description
-2.1 Product Summary
+## 2. Project Description
+### 2.1 Product Summary
 Not for Thieves is a website where users can upload their digital artwork and have it cross reference OpenSeas to see if it has been minted. Outside Users can browse through the other profiles and see others' digital artwork as well. 
 
-2.2 Product Functions
+### 2.2 Product Functions
 Database Integration - The database software used to store the website's data will be MongoDB, AWS, and Google Authentication. The data will handle reads to display user information and writes to update user information aka images and user descriptions. 
 
 Login and Registration - A user will be able to register an account with the website by providing a username/email and a password. They should then be able to login to the website and access their personal account.  
