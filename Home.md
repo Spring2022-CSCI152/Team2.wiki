@@ -13,8 +13,8 @@ Mitchell Maltezo: Backend
 
 1.  Abstract
 2.  Introduction
-   >  Purpose
-   >  Scope
+   * Purpose
+   * Scope
 3.  Project Description
 4. Project Features/Requirements
 5. Prioritization
