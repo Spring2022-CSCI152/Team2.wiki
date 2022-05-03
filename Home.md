@@ -184,17 +184,17 @@ Image Similarity
 
 ID: FR8
 
-Machine Learning; Similar Image Detection
-* Description: The 
-* Rationale: 
-* Dependencies:
+Machine Learning: Similar Image Detection
+* Description: Images uploaded by users should go through a ML model/algorithm that detects when two images are similar.
+* Rationale: Simple image pixel comparison is not sufficient for determining when an image has been stolen or not because image recolors, crops, and other transformations are not captured by simple image similarity algorithms. A more complex method using machine learning is required to detect these more complex cases of art theft.
+* Dependencies: FR8.1, FR8.2, FR5, FR5.1
 
 ID: FR8.1
 
 Machine Learning: Image Feature Extraction
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: Images uploaded by users should undergo feature extraction and principle component analysis (PCA) to determine the most important features that define the image.
+* Rationale: Images need a way to be compared by a ML model for image similarity, which relies on a set of input features/data. PCA is required to limit the number of features extracted and used by the image clustering model and therefore reduce the computational time while still utilizing the most important components/features.
+* Dependencies: FR5, FR5.1
 
 ID: FR8.2
 
