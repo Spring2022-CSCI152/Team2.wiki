@@ -104,6 +104,11 @@ UI Requirements
 
 <img width="879" alt="Sequence Diagram 2 " src="https://user-images.githubusercontent.com/80990614/166404152-bf8491bc-8964-413e-af9f-89399a57abb0.png">
 
+### 4.3 ER Diagram
+
+<img width="879" alt="ER Diagram" src="https://cdn.discordapp.com/attachments/943316130074865680/971078808163721296/ERD_with_colored_entities_UML_notation.png">
+
+
 
 
 
