@@ -82,9 +82,16 @@ Landing page
 * Rationale: 
 * Dependency:
 
+ID: UI1.1
+
+Featured Users
+* Description: 
+* Rationale: 
+* Dependency: 
+
 ID: UI2
 
-Login/Register
+Navigation Bar
 * Description: 
 * Rationale: 
 * Dependency: 
@@ -122,9 +129,9 @@ Register (Gmail)
 ID: FR3
 
 Profile View
-* Description: A logged in user should be able to access and view their own profile. A non-logged in user should be able to view other user's profiles, including their username, bio, socials, and gallery of images.
+* Description: A logged in user should be able to access and view their own profile by clicking a user icon on the navbar. A non-logged in user should be able to view other user's profiles, including their username, bio, socials, and gallery of images.
 * Rationale: Users need a way to view their own profile and other user's profiles so they can provide content and view other user's content/art.
-* Dependencies: FR3.1, FR3.2
+* Dependencies: FR3.1, FR3.2, FR6, UI2
 
 ID: FR3.1
 
@@ -164,20 +171,34 @@ AWS Storage
 ID: FR6
 
 Search
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: User should be able to search for different images and users based on search parameters provided by the user through a search bar input on the navbar. The results of this search should also be displayed to the user, where they can click and access another user's profile.
+* Rationale: Users need a way to explore and find other user's profiles and artwork.
+* Dependencies: FR3, UI2
 
 ID: FR7
 
 Image Similarity
+* Description: Images uploaded by users should be able to be compared for similarity on a 0.0-1.0 scale with a 1.0 similarity score representing two images that are exactly same.
+* Rationale: The website needs a method for determining how similar two images are when determining whether or not to alert users of potential art theft.
+* Dependencies: FR5, FR5.1
+
+ID: FR8
+
+Machine Learning; Similar Image Detection
+* Description: The 
+* Rationale: 
+* Dependencies:
+
+ID: FR8.1
+
+Machine Learning: Image Feature Extraction
 * Description: 
 * Rationale: 
 * Dependencies:
 
-ID: FR8
+ID: FR8.2
 
-Similar Image Clustering
+Machine Learning: Image Clustering
 * Description: 
 * Rationale: 
 * Dependencies:
