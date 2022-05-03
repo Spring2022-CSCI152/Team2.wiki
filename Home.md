@@ -94,30 +94,30 @@ Login/Register
 ID: FR1
 
 Login
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: User should be able to login to their account on the website using their login credentials (email and password). When logging in, user id and login status should be stored locally such that the user doesn't have to login every time they visit the website.
+* Rationale: Users need to be able to provide login credentials to access their account and perform user functions on the website.
+* Dependencies: FR2
 
 ID: FR1.1
 
 Login (Gmail)
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: User should be able to login to their account using the Gmail API. 
+* Rationale: Users can register using their Gmail account so they should also be able to login using the Gmail API verification system.
+* Dependencies: FR2.1
 
 ID: FR2
 
 Register
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: User should be able to register an account on the website using a registration form, in which they provide a name, email, and password with an extra form input for confirming the password. Users should not be able to register more than one account associated with a particular email.
+* Rationale: Users need a way to create an account on the website that identifies them from other users.
+* Dependencies: None
 
 ID: FR2.1
 
 Register (Gmail)
-* Description: 
-* Rationale: 
-* Dependencies: 
+* Description: User should be able to register an account on the website using the Gmail API. As in FR2, a particular Gmail account should only be associated with at most one account on the website's database.
+* Rationale: Offering the Gmail API provides users with a trusted, secure login system independent from the website's security.
+* Dependencies: FR2
 
 ID: FR3
 
