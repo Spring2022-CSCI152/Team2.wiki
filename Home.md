@@ -122,23 +122,44 @@ Register (Gmail)
 ID: FR3
 
 Profile View
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: A logged in user should be able to access and view their own profile. A non-logged in user should be able to view other user's profiles, including their username, bio, socials, and gallery of images.
+* Rationale: Users need a way to view their own profile and other user's profiles so they can provide content and view other user's content/art.
+* Dependencies: FR3.1, FR3.2
+
+ID: FR3.1
+
+Gallery
+* Description: Users should be able to view all images they have uploaded to their profile through a gallery of images located on their profile page.
+* Rationale: Users need to be able to see and share the images they have uploaded to the website through their profile.
+* Dependencies: FR5
+
+ID: FR3.2
+
+Social Media Links
+* Description: Users should be able to link their social media accounts (instagram and twitter) on their profile, which other users can click to be redirected to the associated social media account page.
+* Rationale: Enabling users to share their social media accounts incentivizes other users to explore the artist's content further.
+* Dependencies: None
 
 ID: FR4
 
 Profile Edit
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: Users should be able to edit their profile (profile image, username, bio, and socials) using a form.
+* Rationale: Users need a method for changing the information displayed on their profile.
+* Dependencies: FR3
 
 ID: FR5
 
 Image(s) Upload
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: Users should be able to upload an image or multiple images to their account/profile using a drag and drop box on their profile. This upload functionality should only appear for a logged in user on their profile.
+* Rationale: Users/artists need a way to upload their artwork to the website to share with others and be tracked for image similarity results.
+* Dependencies: FR5.1
+
+ID: FR5.1
+
+AWS Storage
+* Description: Images uploaded by a user should be stored and hosted on an AWS S3 bucket, which provides URLs for accessing/downloading these images and displaying on the website.
+* Rationale: Images need to be stored and hosted somewhere that the website can access remotely and display for users.
+* Dependencies: None
 
 ID: FR6
 
