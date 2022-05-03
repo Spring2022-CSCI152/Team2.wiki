@@ -106,7 +106,7 @@ UI Requirements
 
 ### 4.3 ER Diagram
 
-<img width="879" alt="ER Diagram" src="https://cdn.discordapp.com/attachments/943316130074865680/971078808163721296/ERD_with_colored_entities_UML_notation.png">
+![ER Diagram](https://cdn.discordapp.com/attachments/943316130074865680/971078808163721296/ERD_with_colored_entities_UML_notation.png)
 
 
 
