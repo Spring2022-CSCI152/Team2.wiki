@@ -93,17 +93,81 @@ Login/Register
 
 ID: FR1
 
-Search/Filter
+Login
 * Description: 
 * Rationale: 
-* Dependencies: FR2
+* Dependencies:
+
+ID: FR1.1
+
+Login (Gmail)
+* Description: 
+* Rationale: 
+* Dependencies:
 
 ID: FR2
 
-Database
+Register
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR2.1
+
+Register (Gmail)
 * Description: 
 * Rationale: 
 * Dependencies: 
+
+ID: FR3
+
+Profile View
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR4
+
+Profile Edit
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR5
+
+Image(s) Upload
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR6
+
+Search
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR7
+
+Image Similarity
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR8
+
+Similar Image Clustering
+* Description: 
+* Rationale: 
+* Dependencies:
+
+ID: FR9
+
+Alerts
+* Description: 
+* Rationale: 
+* Dependencies:
+
 
 ### 3.3 Non-functional Requirements
 
