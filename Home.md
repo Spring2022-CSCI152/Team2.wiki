@@ -75,87 +75,35 @@ Resource Constraints
 UI Requirements
 The general UI requirements will contain a home/landing page, login, user profile, profile editing, search page, and finally a navigation bar. Future changes and additions will be added on and updated as we go.
 
-UI 1: Landing page
+ID: UI1
 
-* Description: Initial home page that will contain the general information that will be used by the customer and the worker. It will house login, logout, and register options in the top right corner of the site
-* Rationale: The initial page contains a search option for customers looking for workers, a login/register button for workers, functional navigation, and leads to the result page after a search. It also could also contain ads and a logo for stylizing. 
-* Dependency: In terms of style, none. In terms of functionality,  it will require UI 2 - 6.
+Landing page
+* Description: 
+* Rationale: 
+* Dependency:
 
-UI 2: Login/Register
+ID: UI2
 
-* Description: Assuming the user is on the landing page, the worker can click on the login icon provided on an area of the landing page to either log in or register an account. Account registration is for labor workers to create a profile for customers to look up and/or review. The worker can also link their social media accounts to their registered account.
-* Rationale: Developed for the worker to be able to promote their craft and social media connections.
-* Dependency: UI 1
-
-UI 3: User Profile
-
-* Description: A worker profile that the customer will be able to access as a results page after a search. It is the page that the worker can freely access and edit their profile. The profile includes photos, social media, description, location, etc.
-* Rationale: Serves as an advertisement for the worker to promote themselves. It is shown on the results page or after specific search results.
-* Dependency: UI 1 - 2
-
-UI 4: Profile editing
-
-* Description: Allows the user to edit their work page; I.E. how they upload photos, contact, experience, etc.
-* Rationale: For the user to be able to update their profile and to make their page more appealing.
-* Dependency: UI 1 - 3
-
-UI 5: Search Bar
-
-* Description: The page that is linked from the Landing after a descriptive search by a customer. Contains a list of size N worker profiles with their reviews and related work tags for the customer to review.
-* Rationale: Will be a result of the search bar on landing, allowing the user to filter their options. A search/advanced search bar to continue another search for profile and location based listing.
-* Dependency: UI 1 - 4
-
-UI 6: Search Page
-
-UI 7: Navigation bar
-
-* Description: A top navigation bar below the logo but above the search bar for users to easily navigate.
-* Rationale: Links to every page needed. Results page from search functionality will not be located here. Logging in unlocks profile navigation. Can add extras later down the line.
-* Dependency: UI 1, UI 3
+Login/Register
+* Description: 
+* Rationale: 
+* Dependency: 
 
 ### 3.2 Functional Requirements
 
 ID: FR1
 
 Search/Filter
-* Description: The user will be able to search and filter different profiles using a search bar and filtering options. The results will be collected using a query through the database for potential laborers.
-* Rationale: Users need to have a method for searching for laborers based on their profile information, such as type of work, service rate, experience, etc. This provides the customer the ability to find the type of laborer they need.
+* Description: 
+* Rationale: 
 * Dependencies: FR2
 
 ID: FR2
 
 Database
-* Description: The website will be able to read/write data to a database, which will store information about users including their login information and profile data.
-* Rationale: The data about users and their profiles needs to be stored somewhere and be accessible for display on the website.
-* Dependencies: None
-
-ID: FR3
-
-Writing Reviews
-* Description: The users will be able to write their own reviews on a laborer’s profile.
-* Rationale: Users should be able to add reviews on the website according to their experience with a laborer’s work.
-* Dependencies: FR2
-
-ID: FR4
-
-NLP Analysis of Reviews
-* Description: A Natural Language Processing model will be able to analyze the collection of reviews associated with a specific laborer and determine the sentiment of each review as good, bad, or neutral.
-* Rationale: Users need to be able to get a rough idea of how good or bad a laborer is. By analyzing past reviews, the NLP model can provide an estimation of how other people rated a laborer’s performance to the user.
-* Dependencies: FR2, FR3
-
-ID: FR5
-
-Account Registration
-* Description: The users will be able to register an account on the website using a registration form. The users will be able to provide a username, email, password, phone number, and labor keywords when registering their account.
-* Rationale: Users need to be able to create and register an account on the website so other users can distinguish them through their account names and profile information.
-* Dependencies: UI2, FR2
-
-ID: FR6
-
-Profile Edit
-* Description: The users will be able to edit the information displayed on their profile, which includes their username, location, labors, user bio, phone information, and profile picture.
-* Rationale: Users need to be able to edit their profile pages to reflect their work experience, describe their expertise and types of labor, and to allow other users to see this information.
-* Dependencies: UI4, FR2
+* Description: 
+* Rationale: 
+* Dependencies: 
 
 ### 3.3 Non-functional Requirements
 
