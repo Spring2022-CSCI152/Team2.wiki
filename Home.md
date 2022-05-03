@@ -13,15 +13,13 @@ Travis Quigg: Full Stack
 
 Mitchell Maltezo: Backend
 
-1.  Abstract
-2.  Introduction
-   * Purpose
-   * Scope
-3.  Project Description
-4. Project Features/Requirements
-5. Prioritization
-6. Diagrams
-7. References
+1. Introduction
+ * Purpose
+ * Scope
+2. Project Description 
+3. Project Features/Requirements
+4. Diagrams
+5. References
 
 
 
@@ -77,9 +75,9 @@ Resource Constraints
 
 UI Requirements
 
-## 6. Diagrams 
+## 4. Diagrams 
 
-### 6.1 Wireframes
+### 4.1 Wireframes
 
 <img width="878" alt="Landing Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403865-9e81b977-e752-4bc8-9578-6b2e04ede788.png">
 
@@ -100,7 +98,7 @@ UI Requirements
 
 <img width="879" alt="Alert Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403908-f90213c7-0ce8-4b2b-a970-d48335dfa3fb.png">
 
-### 6.2 Sequence Diagram
+### 4.2 Sequence Diagram
 
 <img width="879" alt="Sequence Diagram 1" src="https://user-images.githubusercontent.com/80990614/166404143-90327c30-15e7-4063-b67c-3eadd2b97143.png">
 
