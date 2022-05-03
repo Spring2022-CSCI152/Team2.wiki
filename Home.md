@@ -199,17 +199,16 @@ Machine Learning: Image Feature Extraction
 ID: FR8.2
 
 Machine Learning: Image Clustering
-* Description: 
-* Rationale: 
-* Dependencies:
+* Description: After extracting features from images, the images should be clustered using K-means clustering into a number of groups that represent similar images.
+* Rationale: By clustering the images based off the features extracted, groups can be made of images that are similar according to those features. Assuming the features are representative of the image's most important qualities, images that have been stolen and transformed in some way should be clustered with the original image and deemed similar.
+* Dependencies: FR8.1
 
 ID: FR9
 
 Alerts
-* Description: 
-* Rationale: 
-* Dependencies:
-
+* Description: Based off the results of FR8, users should be provided an alert for every image that has been found similar enough to their own images and may have been potentially stolen. The user should be provided with their original image and the potentially stolen image.
+* Rationale: In order for users to be made aware of when an image has been uploaded that is similar to their own, the website should provide alerts to users when this occurs.
+* Dependencies: FR8
 
 ### 3.3 Non-functional Requirements
 
