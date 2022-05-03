@@ -76,3 +76,37 @@ Resource Constraints
 ### 3.1 UI Requirements
 
 UI Requirements
+
+## 6. Diagrams 
+
+### 6.1 Wireframes
+
+<img width="878" alt="Landing Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403865-9e81b977-e752-4bc8-9578-6b2e04ede788.png">
+
+<img width="870" alt="About Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403867-c422e4b9-e080-45a9-b2b7-e96f372d90a1.png">
+
+<img width="876" alt="Login Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403870-4c1383b3-7efc-42ab-9f75-a57d6dea5ca3.png">
+
+<img width="877" alt="Registration Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403871-a84f262d-079b-47fc-9d74-a97073f29dd7.png">
+
+<img width="878" alt="Search Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403888-50689f35-1deb-4a69-a215-949d19e1e0ad.png">
+
+
+<img width="879" alt="Account Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403897-09b5e55b-307f-4690-adb6-0e236a5c13a3.png">
+
+<img width="877" alt="Edit Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403902-9ca61d85-d005-4829-a468-8d221eeb5373.png">
+
+<img width="876" alt="Gallery Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403904-c703ba04-c970-4feb-82e8-c5c88c33041e.png">
+
+<img width="879" alt="Alert Page Wireframe" src="https://user-images.githubusercontent.com/80990614/166403908-f90213c7-0ce8-4b2b-a970-d48335dfa3fb.png">
+
+### 6.2 Sequence Diagram
+
+<img width="879" alt="Sequence Diagram 1" src="https://user-images.githubusercontent.com/80990614/166404143-90327c30-15e7-4063-b67c-3eadd2b97143.png">
+
+<img width="879" alt="Sequence Diagram 2 " src="https://user-images.githubusercontent.com/80990614/166404152-bf8491bc-8964-413e-af9f-89399a57abb0.png">
+
+
+
+
+
