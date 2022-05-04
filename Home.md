@@ -251,7 +251,12 @@ NFR: Ease of Use
 
 <img width="879" alt="Sequence Diagram 2 " src="https://user-images.githubusercontent.com/80990614/166404152-bf8491bc-8964-413e-af9f-89399a57abb0.png">
 
-### 4.3 ER Diagram
+### 4.3 UML Diagram
+
+<img width="847" alt="UML Diagram" src="https://user-images.githubusercontent.com/80990614/166627684-74b0b375-49bb-4c84-b88c-073069919f67.png">
+
+
+### 4.4 ER Diagram
 
 ![ER Diagram](https://cdn.discordapp.com/attachments/943316130074865680/971078808163721296/ERD_with_colored_entities_UML_notation.png)
 
