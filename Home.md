@@ -71,32 +71,7 @@ Resource Constraints
 
 
 ## 3. Project Features/ Requirements
-### 3.1 UI Requirements
-UI Requirements
-The general UI requirements will contain a home/landing page, login, user profile, profile editing, search page, and finally a navigation bar. Future changes and additions will be added on and updated as we go.
-
-ID: UI1
-
-Landing page
-* Description: 
-* Rationale: 
-* Dependency:
-
-ID: UI1.1
-
-Featured Users
-* Description: 
-* Rationale: 
-* Dependency: 
-
-ID: UI2
-
-Navigation Bar
-* Description: 
-* Rationale: 
-* Dependency: 
-
-### 3.2 Functional Requirements
+### 3.1 Functional Requirements
 
 ID: FR1
 
@@ -131,7 +106,7 @@ ID: FR3
 Profile View
 * Description: A logged in user should be able to access and view their own profile by clicking a user icon on the navbar. A non-logged in user should be able to view other user's profiles, including their username, bio, socials, and gallery of images.
 * Rationale: Users need a way to view their own profile and other user's profiles so they can provide content and view other user's content/art.
-* Dependencies: FR3.1, FR3.2, FR6, UI2
+* Dependencies: FR3.1, FR3.2, FR6
 
 ID: FR3.1
 
@@ -173,7 +148,7 @@ ID: FR6
 Search
 * Description: User should be able to search for different images and users based on search parameters provided by the user through a search bar input on the navbar. The results of this search should also be displayed to the user, where they can click and access another user's profile.
 * Rationale: Users need a way to explore and find other user's profiles and artwork.
-* Dependencies: FR3, UI2
+* Dependencies: FR3
 
 ID: FR7
 
