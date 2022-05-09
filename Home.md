@@ -25,7 +25,7 @@ Mitchell Maltezo: Backend
 
 ## 1.Introduction
 ### 1.1 Purpose
-Not For Thieves is a web based service made to cross check digital art with OpenSeas to check and see if it has been minted. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
+Not For Thieves is a web based service made to cross check digital art within this web service and see if it has been minted. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
 
 ### 1.2 Scope
 
@@ -33,7 +33,7 @@ Digital Artists will now have an application to cross check their digital artwor
 
 ## 2. Project Description
 ### 2.1 Product Summary
-Not for Thieves is a website where users can upload their digital artwork and have it cross reference OpenSeas to see if it has been minted. Outside Users can browse through the other profiles and see others' digital artwork as well. 
+Not for Thieves is a website where users can upload their digital artwork and have it cross reference with other user's galleries to see if it has been minted. Outside Users can browse through the other profiles and see others' digital artwork as well. 
 
 ### 2.2 Product Functions
 Database Integration - The database software used to store the website's data will be MongoDB, AWS, and Google Authentication. The data will handle reads to display user information and writes to update user information aka images and user descriptions. 
