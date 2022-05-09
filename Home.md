@@ -25,7 +25,7 @@ Mitchell Maltezo: Backend
 
 ## 1.Introduction
 ### 1.1 Purpose
-Not For Thieves is a web based service made to cross check digital art within this web service and see if it has been minted. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
+Not For Thieves is a web based service made to cross check digital art within this website and see if it has been minted. We have provided a wiki here to describe what this service will do and what features will be included. The following provides a more detailed overview of the objectives and priorities of the project.
 
 ### 1.2 Scope
 
